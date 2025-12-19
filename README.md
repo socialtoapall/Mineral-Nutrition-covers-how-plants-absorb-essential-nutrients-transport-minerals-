@@ -1,0 +1,2 @@
+# Mineral-Nutrition-covers-how-plants-absorb-essential-nutrients-transport-minerals-
+TopAll has the indian's largest MCQ question bank, you can practice For NEET With unlimited MCQs on every key concept — from macro &amp; micronutrients to soil-plant relationships and deficiency symptoms. Practice smart, improve accuracy, and walk into the exam confident and prepared!  Strengthen fundamentals. Score higher! 
